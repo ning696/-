@@ -1,0 +1,1 @@
+RF-DETR 当前版本的 COCO_CLASSES 导入路径，以及推理前需要把 OpenCV 的 BGR 转成 RGB

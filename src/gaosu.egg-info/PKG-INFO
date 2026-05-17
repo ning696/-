@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: gaosu
+Version: 0.1.0
+Summary: Highway vehicle counting prototype powered by RF-DETR and ByteTrack.
+Requires-Python: >=3.12
+Requires-Dist: numpy>=2.0
+Requires-Dist: opencv-python>=4.10
+Requires-Dist: rfdetr>=1.5.0
+Requires-Dist: supervision>=0.28.0
+Requires-Dist: torch>=2.6.0
+Requires-Dist: torchvision>=0.21.0
