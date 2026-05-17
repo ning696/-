@@ -1,5 +1,7 @@
 # Gaosu
 
+[我的博客](https://blog.csdn.net/yuncengzhishang/article/details/161168080)
+
 基于 `RF-DETR + ByteTrack + OpenCV` 的固定机位高速公路车辆计数原型。
 
 本项目面向本地高速公路视频，先通过交互式工具标定左侧目标道路的 ROI 和计数线，再使用 RF-DETR 检测车辆、ByteTrack 关联轨迹，并按业务规则统计真正穿过计数线的车辆数量。它不是单帧检测 Demo，而是一套“检测模型 + 多目标跟踪 + ROI 过滤 + 过线计数 + 结果导出”的完整计数流程。
